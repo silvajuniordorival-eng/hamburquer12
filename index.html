@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🍔Hamburgueria</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div id="logo">
+      <h1>🍔Hamburgueria </h1>
+    </div>
+
+    <nav>
+      <a href="#" onclick="mostrarSecao('hamburgueres', this)" >Hambúrgueres</a>
+      <a href="#" onclick="mostrarSecao('bebidas', this)">Bebidas</a>
+      <a href="#" onclick="mostrarSecao('sobremesas', this)">Sobremesas</a>
+   </nav>
+
+  </header>
+  <main>
+
+    <section id="hamburgueres">
+      <h2>Nossos Hamburgueres</h2>
+      <div class="grid-produtos"></div>
+    </section>
+
+    <section id="bebidas">
+      <h2>Nossas Bebidas</h2>
+      <div class="grid-produtos"></div>
+    </section>
+
+    <section id="sobremesas">
+      <h2>Nossas Sobremesas</h2>
+      <div class="grid-produtos"></div>
+    </section>
+
+  </main>
+  <footer>
+    <p>Feito com ❤️ por Dorival Pereira da Silva Junior</p>
+  </footer>
+
+  <script src="script.js"></script>
+  
+</body>
+
+</html>
+
+
+<div class="card">
+
+  <div class="hamburgueres">
+    <img src="foto.cheesburguer" alt="Cheeseburguer">
+    <h3>Cheeseburguer</h3>
+    <p class="descricao">Carne 150g, queijo cheddar, alface, tomate e maionese especial</p>
+    <p class="preco">R$ 24,90</p>
+  </div>
+
+  <div class="bebidas">
+    <img src="foto.coca" alt="Coca-cola">
+    <h3>Coca-cola - Lata 350ml</h3>
+    <p class="">Bebida gaseificada clássica de sabor cola</p>
+    <p class="preco">R$ 5,90</p>
+    </div>
+
+    <div class="button">
+    <button>Adicionar ao pedido</button>
+    </div>
+    
+</div>
